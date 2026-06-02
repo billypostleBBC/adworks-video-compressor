@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Release and generated export artifacts
+dist/
+adworks-video-exports/
+
+# Local OS/editor files
+.DS_Store
+*.swp
+
+# Logs and temporary runtime output
+*.log
+npm-debug.log*
+.npm/

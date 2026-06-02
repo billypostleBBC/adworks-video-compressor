@@ -1,0 +1,19 @@
+{
+  "name": "adworks-video-compressor",
+  "version": "0.1.0",
+  "description": "Local-only Electron wrapper for aggressive HTML5 banner video exports.",
+  "productName": "AdWorks Video Compressor",
+  "main": "src/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "package:mac": "node scripts/package-mac.js",
+    "start": "electron .",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "electron": "^41.7.0"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.3.0"
+  }
+}

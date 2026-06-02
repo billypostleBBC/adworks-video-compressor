@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AdWorks Video Compressor</title>
+    <link rel="stylesheet" href="./styles.css?v=adworks-units" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <div id="toolStatus" class="tool-alert" role="alert" hidden></div>
+
+      <div class="top-grid">
+        <section id="dropZone" class="panel input-panel" aria-label="Drop video files or a folder">
+          <div>
+            <h2>Source</h2>
+            <p class="muted">Choose one or more .mov or .mp4 files, or a folder. Folder mode ignores subfolders.</p>
+            <p class="drop-hint">Drop one or more files, or one folder, anywhere in this area.</p>
+          </div>
+          <div class="button-row">
+            <button id="selectFileButton" type="button">Choose files</button>
+            <button id="selectFolderButton" type="button" class="secondary">Choose folder</button>
+          </div>
+          <div class="selection-box">
+            <span class="selection-label">Selected</span>
+            <strong id="selectionText">No source selected</strong>
+            <span id="outputText" class="muted"></span>
+          </div>
+        </section>
+
+        <section class="panel run-panel">
+          <div>
+            <h2>Exports</h2>
+            <p id="summaryText" class="muted">Select the AdWorks units this video will serve in. Each unit exports MP4, WebM, and a matching poster JPG.</p>
+          </div>
+          <div id="exportActions" class="button-row">
+            <button id="startButton" type="button" disabled>Start compression</button>
+            <button id="cancelButton" type="button" class="secondary danger" disabled>Cancel</button>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel">
+        <div class="unit-heading">
+          <div>
+            <h2>AdWorks units</h2>
+            <p class="muted">Exports are aggressively compressed, keep audio, and resize without cropping or distortion.</p>
+          </div>
+          <strong id="unitCountLabel">0 selected</strong>
+        </div>
+        <div id="unitOptions" class="unit-options" aria-label="AdWorks units"></div>
+        <div class="unit-actions">
+          <button id="selectCommonUnitsButton" type="button" class="secondary">Select common set</button>
+          <button id="selectAllUnitsButton" type="button" class="secondary">Select all</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Queue</h2>
+        <div id="queueList" class="queue-list">
+          <p class="muted">No videos queued.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="./renderer.js?v=adworks-units"></script>
+  </body>
+</html>
